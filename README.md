@@ -16,7 +16,7 @@ Built with a minimal core and a plugin-based architecture, it is designed to be 
 ⚡ Lightweight (pure PHP CLI)
 🔄 Optional auto-update system
 
-git clone https://github.com/YOUR_REPO/necrobot.git
+git clone [https://github.com/YOUR_REPO/necrobot.git](https://github.com/DEATHJ0KER/necrobot_ai.git)
 cd necrobot
 
 Prepare data files
