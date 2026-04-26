@@ -1,0 +1,14 @@
+[
+  {
+    "name": "primary",
+    "url": "https://api.openai.com/v1/chat/completions",
+    "key": "YOUR_API_KEY",
+    "model": "gpt-4o-mini"
+  },
+  {
+    "name": "fallback",
+    "url": "https://api.groq.com/openai/v1/chat/completions",
+    "key": "YOUR_GROQ_KEY",
+    "model": "llama-3.1-8b-instant"
+  }
+]
